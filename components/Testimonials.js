@@ -19,7 +19,7 @@ export default function Testimonials() {
         <h2 className="text-3xl md:text-4xl font-bold mb-6">What Customers Say</h2>
 
         <div className="bg-white p-8 rounded-2xl shadow-md">
-          <p className="italic text-gray-800">"{reviews[index].text}"</p>
+          <p className="italic text-gray-800">&quot;{reviews[index].text}&quot;</p>
           <div className="mt-6 flex items-center justify-between">
             <div>
               <div className="font-semibold text-gray-900">{reviews[index].author}</div>

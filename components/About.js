@@ -1,10 +1,18 @@
 // components/About.js
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="py-20">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
         <div>
-          <img src="/images/about-food.jpg" alt="About us" className="rounded-2xl shadow-xl" />
+          <Image
+            src="/images/about-food.jpg"
+            alt="About Food"
+            width={500}
+            height={500}
+            className="rounded-lg shadow-lg"
+          />
         </div>
 
         <div>

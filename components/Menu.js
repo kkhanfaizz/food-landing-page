@@ -1,4 +1,7 @@
 // components/Menu.js
+
+import Image from "next/image";
+
 const items = [
   { name: "Margherita Pizza", price: "₹299", desc: "Classic pizza with fresh mozzarella.", img: "/images/plate-1.jpg" },
   { name: "Cheesy Burger", price: "₹199", desc: "Juicy beef patty with cheddar.", img: "/images/plate-2.jpg" },
@@ -13,7 +16,13 @@ export default function Menu() {
         <div className="grid md:grid-cols-3 gap-6">
           {items.map((it, idx) => (
             <div key={idx} className="bg-white rounded-xl shadow p-6 flex flex-col items-center">
-              <img src={it.img} alt={it.name} className="w-32 h-32 object-cover rounded-lg mb-4" />
+              <Image
+                src={it.img}
+                alt={it.name}
+                width={200}
+                height={200}
+                className="w-32 h-32 object-cover rounded-lg mb-4"
+              />
               <h3 className="text-xl font-semibold">{it.name}</h3>
               <p className="text-gray-600 mb-4">{it.desc}</p>
               <div className="mt-auto flex items-center gap-4">

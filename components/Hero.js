@@ -1,4 +1,6 @@
 // components/Hero.js
+import Image from "next/image";
+
 export default function Hero() {
   return (
     <section id="hero" className="pt-28 bg-gradient-to-br from-orange-500 to-orange-600 text-white">
@@ -38,10 +40,12 @@ export default function Hero() {
         {/* Right image */}
         <div className="flex justify-center md:justify-end">
           <div className="relative">
-            <img
-              src="/images/hero-food.jpg"
-              alt="Delicious food"
-              className="w-80 md:w-[420px] rounded-2xl shadow-2xl"
+            <Image
+                src="/images/hero-food.jpg" // public folder ke andar image rakho
+                alt="Food"
+                width={500}
+                height={500}
+                className="rounded-lg shadow-lg"
             />
             <div className="absolute -bottom-4 -left-4 bg-white rounded-xl px-4 py-2 shadow-lg">
               <div className="text-sm text-gray-700 font-semibold">Starter Pack</div>
